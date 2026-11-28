@@ -10,6 +10,6 @@ Gem::Specification.new do |spec|
 
   spec.files         = Dir["lib/**/*.rb"]
   spec.require_paths = ["lib"]
-  spec.add_dependency "mini_magick", "~> 4.11"
-  spec.required_ruby_version = ">= 3.0"
+  spec.add_dependency "ruby-vips"
+  spec.required_ruby_version = ">= 2.7"
 end
